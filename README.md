@@ -51,6 +51,7 @@ If you find this useful, a ⭐ helps others discover it.
 - **[Victrays](https://victrays.com)** — AI tools directory
 - **[Supertools (Rundown)](https://www.rundown.ai)** — Curated AI tools listing
 - **[Aimarketing](https://aimarketing.directory)** — AI tools directory
+- **[ToolWorthy](https://www.toolworthy.ai/)** — AI software discovery, comparisons and industry guides; free browsing, paid maker submissions ($49/$99).
 
 ---
 
