@@ -13,6 +13,7 @@ If you find this useful, a ⭐ helps others discover it.
 - **[Dang](https://dang.ai)** _(DR 81)_ — AI tools directory
 - **[ToolPilot](https://toolpilot.ai)** _(DR 77)_ — AI product discovery site
 - **[Future Tools](https://www.futuretools.io)** _(DR 69)_ — Matt Wolfe's curated AI tools directory
+- **[RankInPublic](https://rankinpublic.xyz/agents)** _(DR 55)_ — Curated SaaS & AI product directory with weekly tournaments and a keyless Agent Submission API (`/api/agent/submit`, `/llms.txt`)
 
 ## 📈 Mid-Authority AI Directories (DR 20–49)
 
